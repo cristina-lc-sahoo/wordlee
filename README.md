@@ -1,6 +1,6 @@
 # Wordlee
 
-A browser-based word guessing game inspired by the already popular game [Wordle](https://www.nytimes.com/games/wordle/index.html). Built with Python and FastAPI, containerized with Docker, and deployed to AWS.
+A browser-based word guessing game inspired by the already popular game Wordle. Built with Python and FastAPI, containerized with Docker, and deployed to AWS.
 
 ## Screenshots
 
