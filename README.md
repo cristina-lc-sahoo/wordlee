@@ -4,11 +4,9 @@ A browser-based word guessing game inspired by the already popular game [Wordle]
 
 ## Screenshots
 
-![Wordlee Screenshot 1](images/wordlee1.png)
-
-![Wordlee Screenshot 2](images/wordlee2.png)
-
-![Wordlee Screenshot 3](images/wordlee3.png)
+<img src="images/wordlee1.png" width="400">
+<img src="images/wordlee2.png" width="400">
+<img src="images/wordlee3.png" width="400">
 
 
 ## Overview
