@@ -1,15 +1,14 @@
-Here's the complete updated README with all three screenshots and `.dockerignore` included.
-
 # Wordlee
 
 A browser-based word guessing game inspired by the already popular game [Wordle](https://www.nytimes.com/games/wordle/index.html). Built with Python and FastAPI, containerized with Docker, and deployed to AWS.
 
 ## Screenshots
 
+![Wordlee Screenshot 1](images/wordlee1.png)
 
+![Wordlee Screenshot 2](images/wordlee2.png)
 
-
-
+![Wordlee Screenshot 3](images/wordlee3.png)
 
 
 ## Overview
