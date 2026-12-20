@@ -6,9 +6,9 @@ A browser-based word guessing game inspired by the already popular game [Wordle]
 
 <table>
   <tr>
-    <td><img src="images/wordlee1.png" width="250"></td>
-    <td><img src="images/wordlee2.png" width="250"></td>
     <td><img src="images/wordlee3.png" width="250"></td>
+    <td><img src="images/wordlee2.png" width="250"></td>
+    <td><img src="images/wordlee1.png" width="250"></td>
   </tr>
 </table>
 
